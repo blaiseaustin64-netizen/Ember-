@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ember & Spice — Contemporary Nigerian dining in Lagos. Bold flavors, warm hospitality, and an unforgettable experience. Reserve your table today.">
+  <meta name="keywords" content="Nigerian restaurant, Lagos dining, jollof, suya, contemporary African cuisine, fine dining Lagos">
+  <meta name="author" content="Ember & Spice">
+  <meta property="og:title" content="Ember & Spice | Contemporary Nigerian Dining">
+  <meta property="og:description" content="A taste worth remembering. Contemporary Nigerian dining crafted with fire, flavor and intention.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="01-hero.jpg">
+  <title>Ember & Spice | Contemporary Nigerian Dining</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__logo">EMBER <span>&</span> SPICE</a>
+
+      <nav class="nav__links" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#story">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#reserve" class="btn btn--primary nav__cta">Reserve a Table</a>
+
+      <button class="nav__toggle" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="#home">Home</a>
+    <a href="#story">Our Story</a>
+    <a href="#menu">Menu</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+    <a href="#reserve" class="btn btn--primary">Reserve a Table</a>
+  </div>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <img src="01-hero.jpg" alt="Ember & Spice signature dish presentation" fetchpriority="high">
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__label">Contemporary Nigerian Dining</p>
+      <h1 class="hero__title">A Taste Worth Remembering.</h1>
+      <p class="hero__text">Bold flavors, refined technique, and the warmth of Nigerian hospitality — crafted with fire and intention.</p>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--primary">View Menu</a>
+        <a href="#reserve" class="btn btn--secondary">Reserve a Table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== STORY ==================== -->
+  <section class="section section--cream" id="story">
+    <div class="container story">
+      <div class="story__content reveal">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title section-title--dark">Where Flavor Meets Fire.</h2>
+        <p class="section-text" style="color: var(--color-muted);">
+          Born from a deep respect for Nigerian culinary heritage, Ember & Spice reimagines classic flavors through a contemporary lens. We source the finest local ingredients, honor time-tested techniques, and present each dish with quiet elegance.
+        </p>
+        <p class="section-text" style="color: var(--color-muted); margin-top: 1rem;">
+          Every plate tells a story of home, of celebration, and of the fire that transforms simple ingredients into something unforgettable.
+        </p>
+      </div>
+      <div class="story__image reveal">
+        <img src="13-table-setting.jpg" alt="Elegant table setting at Ember & Spice" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SIGNATURE DISHES ==================== -->
+  <section class="section section--charcoal" id="dishes">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">Signature Dishes</span>
+        <h2 class="section-title">Crafted with Intention</h2>
+        <p class="section-text mx-auto" style="color: var(--color-muted);">
+          A selection of our most loved plates — where tradition meets refined technique.
+        </p>
+      </div>
+
+      <div class="dishes__grid">
+        <!-- Dish 1: Jollof -->
+        <article class="dish reveal">
+          <div class="dish__image">
+            <img src="02-jollof-rice.jpg" alt="Party jollof rice with grilled protein" loading="lazy">
+          </div>
+          <div class="dish__body">
+            <h3 class="dish__name">Heritage Jollof</h3>
+            <p class="dish__desc">Smoky party-style jollof, slow-cooked over open flame with thyme, bay and premium long-grain rice.</p>
+            <div class="dish__footer">
+              <span class="dish__price">₦8,500</span>
+              <a href="#menu" class="dish__link">View Menu →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Dish 2: Grilled Chicken -->
+        <article class="dish reveal">
+          <div class="dish__image">
+            <img src="03-grilled-chicken.jpg" alt="Grilled spicy chicken" loading="lazy">
+          </div>
+          <div class="dish__body">
+            <h3 class="dish__name">Charred Pepper Chicken</h3>
+            <p class="dish__desc">Free-range chicken marinated in roasted pepper, garlic and local spices, finished over charcoal.</p>
+            <div class="dish__footer">
+              <span class="dish__price">₦12,500</span>
+              <a href="#menu" class="dish__link">View Menu →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Dish 3: Suya -->
+        <article class="dish reveal">
+          <div class="dish__image">
+            <img src="04-suya-skewers.jpg" alt="Premium beef suya skewers" loading="lazy">
+          </div>
+          <div class="dish__body">
+            <h3 class="dish__name">Ember Suya Skewers</h3>
+            <p class="dish__desc">Tender beef threaded and dusted with our house yaji spice blend, grilled to perfection.</p>
+            <div class="dish__footer">
+              <span class="dish__price">₦9,800</span>
+              <a href="#menu" class="dish__link">View Menu →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Dish 4: Shrimp -->
+        <article class="dish reveal">
+          <div class="dish__image">
+            <img src="05-grilled-shrimp.jpg" alt="Grilled tiger prawns" loading="lazy">
+          </div>
+          <div class="dish__body">
+            <h3 class="dish__name">Tiger Prawns à la Ember</h3>
+            <p class="dish__desc">Jumbo prawns brushed with citrus-chili butter and finished with fresh herbs over high heat.</p>
+            <div class="dish__footer">
+              <span class="dish__price">₦15,500</span>
+              <a href="#menu" class="dish__link">View Menu →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Dish 5: Dessert -->
+        <article class="dish reveal">
+          <div class="dish__image">
+            <img src="06-dessert.jpg" alt="Signature dessert" loading="lazy">
+          </div>
+          <div class="dish__body">
+            <h3 class="dish__name">Cocoa & Plantain</h3>
+            <p class="dish__desc">Warm plantain caramel, dark chocolate mousse and toasted coconut — a modern Nigerian finish.</p>
+            <div class="dish__footer">
+              <span class="dish__price">₦6,200</span>
+              <a href="#menu" class="dish__link">View Menu →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Dish 6: Macro detail -->
+        <article class="dish reveal">
+          <div class="dish__image">
+            <img src="12-food-macro-detail.jpg" alt="Close-up of spice-rubbed dish" loading="lazy">
+          </div>
+          <div class="dish__body">
+            <h3 class="dish__name">Spice-Rubbed Short Rib</h3>
+            <p class="dish__desc">Slow-braised short rib with our signature spice crust, served with silky yam purée.</p>
+            <div class="dish__footer">
+              <span class="dish__price">₦18,000</span>
+              <a href="#menu" class="dish__link">View Menu →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FULL MENU ==================== -->
+  <section class="section section--cream" id="menu">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">The Menu</span>
+        <h2 class="section-title section-title--dark">Explore Our Kitchen</h2>
+        <p class="section-text mx-auto" style="color: var(--color-muted);">
+          Seasonal ingredients. Time-honored recipes. Contemporary presentation.
+        </p>
+      </div>
+
+      <div class="menu__tabs reveal" role="tablist">
+        <button class="menu__tab active" data-tab="starters" role="tab">Starters</button>
+        <button class="menu__tab" data-tab="mains" role="tab">Mains</button>
+        <button class="menu__tab" data-tab="grills" role="tab">Grills</button>
+        <button class="menu__tab" data-tab="seafood" role="tab">Seafood</button>
+        <button class="menu__tab" data-tab="desserts" role="tab">Desserts</button>
+        <button class="menu__tab" data-tab="drinks" role="tab">Drinks</button>
+      </div>
+
+      <!-- Starters -->
+      <div class="menu__panel active" id="starters" role="tabpanel">
+        <div class="menu__item">
+          <h4 class="menu__item-name">Pepper Soup (Assorted)</h4>
+          <span class="menu__item-price">₦6,500</span>
+          <p class="menu__item-desc">Light broth of local spices, goat or chicken, finished with scent leaves.</p>
+        </div>
+        <div class="menu__item">
+          <h4 class="menu__item-name">Suya Spring Rolls</h4>
+          <span class="menu__item-price">₦5,800</span>
+          <p class="menu__item-desc">Crispy rolls filled with spiced beef, onion and yaji, served with chili oil.</p>
+        </div>
+        <div class="menu__item">
+          <h4 class="menu__item-name">Plantain & Avocado</h4>
+          <span class="menu__item-price">₦5,200</span>
+          <p class="menu__item-desc">Ripe plantain, avocado, smoked fish flakes and palm oil vinaigrette.</p>
+        </div>
+        <div class="menu__item">
+          <h4 class="menu__item-name">Gizzard Skewers</h4>
+          <span class="menu__item-price">₦4,900</span>
+          <p class="menu__item-desc">Charred gizzard with suya spice and a cooling yogurt dip.</p>
+        </div>
+      </div>
+
+      <!-- Mains -->
+      <div class="menu__panel" id="mains" role="tabpanel">
+        <div class="menu__item">
+          <h4 class="menu__item-name">Heritage Jollof</h4>
+          <span class="menu__item-price">₦8,500</span>
+          <p class="menu__item-desc">Party-style jollof with choice of grilled chicken or fish.</p>
+        </div>
+        <div class="menu__item">
+          <h4 class="menu__item-name">Egusi & Pounded Yam</h4>
+          <span class="menu__item-price">₦11,000</span>
+          <p class="menu__item-desc">Melon seed soup with assorted meat, served with smooth pounded yam.</p>
+        </div>
+        <div class="menu__item">
+          <h4 class="menu__item-name">Ofada Rice & Ayamase</h4>
+          <span class="menu__item-price">₦9,200</span>
+          <p class="menu__item-desc">Local ofada rice with spicy green pepper stew and assorted protein.</p>
+        </div>
+        <div class="menu__item">
+          <h4 class="menu__item-name">Spice-Rubbed Short Rib</h4>
+          <span class="menu__item-price">₦18,000</span>
+          <p class="menu__item-desc">Slow-braised short rib, yam purée, roasted vegetables.</p>
+        </div>
+      </div>
+
+      <!-- Grills -->
+      <div class="menu__panel" id="grills" role="tabpanel">
+        <div class="menu__item">
+          <h4 class="menu__item-name">Ember Suya Skewers</h4>
+          <span class="menu__item-price">₦9,800</span>
+          <p class="menu__item-desc">House yaji-spiced beef, grilled over charcoal.</p>
+        </div>
+        <div class="menu__item">
+          <h4 class="menu__item-name">Charred Pepper Chicken</h4>
+          <span class="menu__item-price">₦12,500</span>
+          <p class="menu__item-desc">Half free-range chicken, roasted pepper marinade.</p>
+        </div>
+        <div class="menu__item">
+          <h4 class="menu__item-name">Grilled Lamb Chops</h4>
+          <span class="menu__item-price">₦16,500</span>
+          <p class="menu__item-desc">Herb-marinated chops with chili butter and seasonal greens.</p>
+        </div>
+        <div class="menu__item">
+          <h4 class="menu__item-name">Mixed Grill Platter</h4>
+          <span class="menu__item-price">₦22,000</span>
+          <p class="menu__item-desc">Suya, chicken, gizzard and plantain for two.</p>
+        </div>
+      </div>
+
+      <!-- Seafood -->
+      <div class="menu__panel" id="seafood" role="tabpanel">
+        <div class="menu__item">
+          <h4 class="menu__item-name">Tiger Prawns à la Ember</h4>
+          <span class="menu__item-price">₦15,500</span>
+          <p class="menu__item-desc">Jumbo prawns, citrus-chili butter, fresh herbs.</p>
+        </div>
+        <div class="menu__item">
+          <h4 class="menu__item-name">Grilled Catfish</h4>
+          <span class="menu__item-price">₦13,800</span>
+          <p class="menu__item-desc">Whole catfish, local spices, served with pepper sauce.</p>
+        </div>
+        <div class="menu__item">
+          <h4 class="menu__item-name">Seafood Okra</h4>
+          <span class="menu__item-price">₦14,200</span>
+          <p class="menu__item-desc">Okra soup with prawns, crab and fish, served with eba or fufu.</p>
+        </div>
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu__panel" id="desserts" role="tabpanel">
+        <div class="menu__item">
+          <h4 class="menu__item-name">Cocoa & Plantain</h4>
+          <span class="menu__item-price">₦6,200</span>
+          <p class="menu__item-desc">Warm plantain caramel, dark chocolate mousse, toasted coconut.</p>
+        </div>
+        <div class="menu__item">
+          <h4 class="menu__item-name">Puff-Puff & Ice Cream</h4>
+          <span class="menu__item-price">₦4,800</span>
+          <p class="menu__item-desc">Classic puff-puff with vanilla ice cream and honey drizzle.</p>
+        </div>
+        <div class="menu__item">
+          <h4 class="menu__item-name">Zobo Sorbet</h4>
+          <span class="menu__item-price">₦3,900</span>
+          <p class="menu__item-desc">Refreshing hibiscus sorbet with fresh mint.</p>
+        </div>
+      </div>
+
+      <!-- Drinks -->
+      <div class="menu__panel" id="drinks" role="tabpanel">
+        <div class="menu__item">
+          <h4 class="menu__item-name">House Chapman</h4>
+          <span class="menu__item-price">₦3,500</span>
+          <p class="menu__item-desc">Our signature non-alcoholic cocktail with citrus and bitters.</p>
+        </div>
+        <div class="menu__item">
+          <h4 class="menu__item-name">Zobo Infusion</h4>
+          <span class="menu__item-price">₦2,800</span>
+          <p class="menu__item-desc">Fresh hibiscus, ginger and pineapple.</p>
+        </div>
+        <div class="menu__item">
+          <h4 class="menu__item-name">Palm Wine (Fresh)</h4>
+          <span class="menu__item-price">₦4,200</span>
+          <p class="menu__item-desc">Locally sourced, served chilled.</p>
+        </div>
+        <div class="menu__item">
+          <h4 class="menu__item-name">Selection of Nigerian Craft Beers</h4>
+          <span class="menu__item-price">from ₦3,000</span>
+          <p class="menu__item-desc">Ask your server for today’s selection.</p>
+        </div>
+        <div class="menu__item">
+          <h4 class="menu__item-name">Wine by the Glass</h4>
+          <span class="menu__item-price">from ₦6,500</span>
+          <p class="menu__item-desc">Curated reds, whites and sparkling.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DINING EXPERIENCE ==================== -->
+  <section class="section section--charcoal" id="experience">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">The Experience</span>
+        <h2 class="section-title">More Than a Meal.</h2>
+        <p class="section-text mx-auto" style="color: var(--color-muted);">
+          Soft lighting, thoughtful details, and the quiet energy of a room where people gather to celebrate flavor and connection.
+        </p>
+      </div>
+
+      <div class="experience__grid">
+        <div class="exp-card exp-card--large reveal">
+          <img src="07-interior-main-dining.jpg" alt="Main dining room at Ember & Spice" loading="lazy">
+        </div>
+        <div class="exp-card exp-card--wide reveal">
+          <img src="08-bar-lounge.jpg" alt="Bar and lounge area" loading="lazy">
+        </div>
+        <div class="exp-card exp-card--tall reveal">
+          <img src="10-couple-dining.jpg" alt="Couple dining experience" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CHEF ==================== -->
+  <section class="section section--soft">
+    <div class="container chef">
+      <div class="chef__image reveal">
+        <img src="09-chef-portrait.jpg" alt="Executive Chef at Ember & Spice" loading="lazy">
+      </div>
+      <div class="chef__content reveal">
+        <span class="section-label">The Kitchen</span>
+        <h2 class="section-title">Crafted by Fire.</h2>
+        <p class="section-text" style="color: var(--color-muted);">
+          Our kitchen is guided by a simple philosophy: respect the ingredient, honor the heritage, and never stop refining the technique. Every dish begins with local produce and ends with intention.
+        </p>
+        <blockquote class="chef__quote">
+          “We cook the food we grew up loving — only now with sharper focus and quieter confidence.”
+        </blockquote>
+        <p class="chef__name">Chef Adaeze Okonkwo</p>
+        <p class="chef__role">Executive Chef & Co-Founder</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== GALLERY ==================== -->
+  <section class="section section--cream">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">Moments</span>
+        <h2 class="section-title section-title--dark">A Glimpse Inside</h2>
+      </div>
+
+      <div class="gallery__grid">
+        <div class="gallery__item gallery__item--wide reveal">
+          <img src="11-group-dining.jpg" alt="Group dining at Ember & Spice" loading="lazy">
+        </div>
+        <div class="gallery__item reveal">
+          <img src="12-food-macro-detail.jpg" alt="Food detail" loading="lazy">
+        </div>
+        <div class="gallery__item reveal">
+          <img src="13-table-setting.jpg" alt="Table setting detail" loading="lazy">
+        </div>
+        <div class="gallery__item gallery__item--wide reveal">
+          <img src="08-bar-lounge.jpg" alt="Lounge atmosphere" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="section section--charcoal">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">Guest Voices</span>
+        <h2 class="section-title">What They Say</h2>
+      </div>
+
+      <div class="testimonials__grid">
+        <div class="testimonial reveal">
+          <p class="testimonial__text">“The jollof alone is worth the visit. Everything felt intentional — from the lighting to the last bite of dessert.”</p>
+          <p class="testimonial__author">Tunde A.</p>
+          <p class="testimonial__meta">Lagos</p>
+        </div>
+        <div class="testimonial reveal">
+          <p class="testimonial__text">“A beautiful balance of home and fine dining. The suya skewers and the service made our anniversary special.”</p>
+          <p class="testimonial__author">Amaka & Chidi O.</p>
+          <p class="testimonial__meta">Lekki</p>
+        </div>
+        <div class="testimonial reveal">
+          <p class="testimonial__text">“Finally a place that treats Nigerian food with the respect and creativity it deserves. We’ll be back.”</p>
+          <p class="testimonial__author">Fatima B.</p>
+          <p class="testimonial__meta">Victoria Island</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== RESERVATION CTA ==================== -->
+  <section class="cta" id="reserve">
+    <div class="cta__bg">
+      <img src="14-final-cta-night.jpg" alt="Evening atmosphere at Ember & Spice" loading="lazy">
+    </div>
+    <div class="cta__overlay"></div>
+    <div class="cta__content reveal">
+      <span class="section-label">Reservations</span>
+      <h2 class="section-title">Your Table Is Waiting.</h2>
+      <p class="section-text mx-auto" style="color: rgba(247,242,235,0.85);">
+        Join us for an evening of bold flavors, warm hospitality and unforgettable moments.
+      </p>
+      <div class="cta__actions">
+        <a href="#" data-wa data-wa-msg="reserve" class="btn btn--primary" target="_blank" rel="noopener">
+          Chat on WhatsApp
+        </a>
+        <a href="#" data-config-href="phone" class="btn btn--secondary">Call Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LOCATION & HOURS ==================== -->
+  <section class="section section--cream" id="contact">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">Visit Us</span>
+        <h2 class="section-title section-title--dark">Location & Hours</h2>
+      </div>
+
+      <div class="location__grid reveal">
+        <div class="location__info">
+          <h3>Address</h3>
+          <p>
+            <span data-config="address.line1">12 Admiralty Way</span><br>
+            <span data-config="address.line2">Lekki Phase 1</span><br>
+            <span data-config="address.line3">Lagos, Nigeria</span>
+          </p>
+
+          <h3 style="margin-top: 1.75rem;">Contact</h3>
+          <p>
+            <a href="#" data-config-href="phone" data-config-text>+234 800 000 0000</a><br>
+            <a href="#" data-wa target="_blank" rel="noopener">WhatsApp</a><br>
+            <a href="#" data-config-href="email" data-config-text>hello@emberandspice.ng</a>
+          </p>
+
+          <h3 style="margin-top: 1.75rem;">Opening Hours</h3>
+          <ul class="hours-list">
+            <li><span>Tuesday – Thursday</span> <span>12:00 – 22:00</span></li>
+            <li><span>Friday – Saturday</span> <span>12:00 – 23:00</span></li>
+            <li><span>Sunday</span> <span>12:00 – 21:00</span></li>
+            <li><span>Monday</span> <span>Closed</span></li>
+          </ul>
+        </div>
+
+        <div class="location__map">
+          <!-- Replace this div with a real Google Maps embed when customizing -->
+          <div style="text-align:center; padding: 2rem;">
+            <p style="margin-bottom: 0.75rem; font-weight: 500; color: var(--color-charcoal);">Map Placeholder</p>
+            <p style="font-size: 0.85rem;">Replace with Google Maps embed<br>for the real restaurant location.</p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn--outline-dark" style="margin-top: 1.25rem;">
+              Get Directions
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#home" class="nav__logo">EMBER <span>&</span> SPICE</a>
+          <p>Contemporary Nigerian dining with a refined, warm and sophisticated atmosphere. Crafted with fire, flavor and intention.</p>
+        </div>
+
+        <div>
+          <h4 class="footer__title">Explore</h4>
+          <div class="footer__links">
+            <a href="#story">Our Story</a>
+            <a href="#menu">Menu</a>
+            <a href="#experience">Experience</a>
+            <a href="#reserve">Reservations</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__title">Contact</h4>
+          <div class="footer__links">
+            <a href="#" data-config-href="phone" data-config-text>+234 800 000 0000</a>
+            <a href="#" data-wa target="_blank" rel="noopener">WhatsApp</a>
+            <a href="#" data-config-href="email" data-config-text>hello@emberandspice.ng</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__title">Hours</h4>
+          <div class="footer__links">
+            <p style="font-size: 0.9rem; margin-bottom: 0.4rem;">Tue – Thu: 12:00 – 22:00</p>
+            <p style="font-size: 0.9rem; margin-bottom: 0.4rem;">Fri – Sat: 12:00 – 23:00</p>
+            <p style="font-size: 0.9rem;">Sun: 12:00 – 21:00</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Ember & Spice. All rights reserved.</p>
+        <div class="footer__social">
+          <a href="#" data-config-href="instagram" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+          <a href="#" data-wa target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
